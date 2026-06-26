@@ -33,7 +33,7 @@ Visual Studio Code
 1. Install Python
 2. Download the project
 3. Open it in VS Code
-4. Run `main.py`
+4. Run `app.py`
 
 ## Author
 
